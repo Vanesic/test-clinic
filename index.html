@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Задание для фронта</title>
+		<link rel="stylesheet" href="./src/css/style.css" />
+		<link rel="stylesheet" href="./src/css/forms.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+		/>
+	</head>
+
+	<body>
+		<header>
+			<div class="header-alert">
+				<span class="header-alert-text"
+					>Имеются противопоказания, необходимо проконсультироваться
+					со специалистом 18+</span
+				>
+			</div>
+			<div class="container header-container">
+				<div class="logo">
+					<a href="#"><img src="./src/images/icon.svg" /> </a>
+				</div>
+				<nav id="nav">
+					<ul>
+						<li><a href="#">Услуги</a></li>
+						<li><a href="#">Этапы лечения</a></li>
+						<li><a href="#">О нас</a></li>
+						<li><a href="#">Отзывы</a></li>
+						<li><a href="#">Контакты</a></li>
+					</ul>
+					<div class="contact-info-burger">
+						<div class="phone">8 (906) 180-00-41</div>
+						<span>Работаем 24/7</span>
+					</div>
+					<button class="btn-call-burger open-modal-mobile">
+						Заказать звонок
+					</button>
+				</nav>
+				<div class="contact-info">
+					<div class="phone">8 (906) 180-00-41</div>
+					<span>Работаем 24/7</span>
+				</div>
+				<div class="burger" id="burger">
+					<span></span>
+					<span></span>
+					<span></span>
+				</div>
+				<button class="btn-call open-modal">Заказать звонок</button>
+			</div>
+		</header>
+        <!-- Баннер -->
+		<section class="banner">
+			<div class="container banner-container">
+				<div class="banner-content">
+					<h2 class="banner-title">
+						Срочный вызов <br />
+						врача-нарколога
+					</h2>
+					<ul class="advantages">
+						<li>
+							<div class="check-icon">
+								<img src="./src/images/check.svg" />
+							</div>
+							<span>
+								Сохраняем анонимность, не требуем паспорт и не
+								ставим на учёт
+							</span>
+						</li>
+						<li>
+							<div class="check-icon">
+								<img src="./src/images/check.svg" />
+							</div>
+							<span>
+								Помощь квалифицированного врача на дому
+							</span>
+						</li>
+						<li>
+							<div class="check-icon">
+								<img src="./src/images/check.svg" />
+							</div>
+							<span> Приедем на адрес за 20 минут </span>
+						</li>
+						<li>
+							<div class="check-icon">
+								<img src="./src/images/check.svg" />
+							</div>
+							<span> Первичная консультация - бесплатно </span>
+						</li>
+					</ul>
+					<div class="banner-buttons">
+						<button class="btn btn-primary">Получить помощь</button>
+						<button class="btn btn-secondary">
+							Заказать звонок
+						</button>
+					</div>
+				</div>
+				<div class="banner-image-person">
+					<img
+						src="./src/images/e8b849c9f1189a8ed82fe434191884f27baf6a82.png"
+						alt="Срочный вызов врача-нарколога"
+					/>
+				</div>
+				<div class="banner-image">
+					<img
+						src="./src/images/f6d3d832ff23aa00df86c11aee6b031cb044c75e.jpg"
+						alt="Срочный вызов врача-нарколога"
+					/>
+				</div>
+			</div>
+		</section>
+		<!-- Блок услуг -->
+		<section class="services" id="services">
+			<div class="container">
+				<h2>Наши услуги</h2>
+				<div class="services-grid">
+					<div class="service-card">
+						<div class="service-img">
+							<img src="./src/images/services/image.png" />
+						</div>
+						<div class="service-content">
+							<h3>Cтандартная терапия</h3>
+							<p>
+								Для облегчения похмельного синдрома и прерывания
+								запоя. А также при алкогольном отравлении
+							</p>
+							<div class="service-price">
+								<div class="price">от 2400 ₽</div>
+								<div class="button-health">
+									<a href="#">Начать лечение</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="service-card">
+						<div class="service-img">
+							<img src="./src/images/services/image.png" />
+						</div>
+						<div class="service-content">
+							<h3>Усиленная терапия</h3>
+							<p>
+								Рекомендуется для облегчения похмелья и
+								прерывания запоев длительностью до недели
+							</p>
+							<div class="service-price">
+								<div class="price">от 5800 ₽</div>
+								<div class="button-health">
+									<a href="#">Начать лечение</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="service-card">
+						<div class="service-img">
+							<img src="./src/images/services/image.png" />
+						</div>
+						<div class="service-content">
+							<h3>Восстановление+</h3>
+							<p>
+								Для облегчения похмельного синдрома и прерывания
+								запоя. А также при алкогольном отравлении
+							</p>
+							<div class="service-price">
+								<div class="price">от 15 800 ₽</div>
+								<div class="button-health">
+									<a href="#">Начать лечение</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="service-card">
+						<div class="service-img">
+							<img src="./src/images/services/image.png" />
+						</div>
+						<div class="service-content">
+							<h3>Максимальная терапия</h3>
+							<p>
+								Для облегчения похмельного синдрома и прерывания
+								запоя. А также при алкогольном отравлении
+							</p>
+							<div class="service-price">
+								<div class="price">от 18 800 ₽</div>
+								<div class="button-health">
+									<a href="#">Начать лечение</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="service-card">
+						<div class="service-img">
+							<img src="./src/images/services/image.png" />
+						</div>
+						<div class="service-content">
+							<h3>Кодирование+</h3>
+							<p>
+								Рекомендуется для облегчения похмелья и
+								прерывания запоев длительностью до недели
+							</p>
+							<div class="service-price">
+								<div class="price">от 3200 ₽</div>
+								<div class="button-health">
+									<a href="#">Начать лечение</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="service-card">
+						<div class="service-img">
+							<img src="./src/images/services/image.png" />
+						</div>
+						<div class="service-content">
+							<h3>Выезд нарколога на дом</h3>
+							<p>
+								Для облегчения похмельного синдрома и прерывания
+								запоя. А также при алкогольном отравлении
+							</p>
+							<div class="service-price">
+								<div class="price">от 3500 ₽</div>
+								<div class="button-health">
+									<a href="#">Начать лечение</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+        <!-- Блок с этапами лечения -->
+		<section class="treatment-stages">
+			<div class="container">
+				<h2>Этапы лечения</h2>
+				<div class="stages-container">
+					<div class="stage">
+						<div class="stage-number">01</div>
+						<div class="stage-line-container">
+							<div class="stage-line"></div>
+						</div>
+						<div class="stage-content">
+							<img
+								src="./src/images/stages/01.svg"
+								alt="Консультация"
+								class="stage-image"
+							/>
+							<p class="stage-text">Диагностика состояния</p>
+						</div>
+					</div>
+					<div class="stage">
+						<div class="stage-number">02</div>
+						<div class="stage-line-container">
+							<div class="stage-line"></div>
+						</div>
+						<div class="stage-content">
+							<img
+								src="./src/images/stages/02.svg"
+								alt="Обследование"
+								class="stage-image"
+							/>
+							<p class="stage-text">Составление плана лечения</p>
+						</div>
+					</div>
+					<div class="stage">
+						<div class="stage-number">03</div>
+						<div class="stage-line-container">
+							<div class="stage-line"></div>
+						</div>
+						<div class="stage-content">
+							<img
+								src="./src/images/stages/03.svg"
+								alt="План лечения"
+								class="stage-image"
+							/>
+							<p class="stage-text">Снятие симптомов</p>
+						</div>
+					</div>
+					<div class="stage">
+						<div class="stage-number">04</div>
+						<div class="stage-line-container">
+							<div class="stage-line"></div>
+						</div>
+						<div class="stage-content">
+							<img
+								src="./src/images/stages/04.svg"
+								alt="Подготовка"
+								class="stage-image"
+							/>
+							<p class="stage-text">Восстановление организма</p>
+						</div>
+					</div>
+					<div class="stage">
+						<div class="stage-number">05</div>
+						<div class="stage-line-container">
+							<div class="stage-line"></div>
+						</div>
+						<div class="stage-content">
+							<img
+								src="./src/images/stages/05.svg"
+								alt="Лечение"
+								class="stage-image"
+							/>
+							<p class="stage-text">Бесплатные консультации</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+        <!--Блок о клинике -->
+		<section class="about-clinic">
+			<div class="container about-clinic-container">
+				<div class="about-clinic-content">
+					<h2 class="about-clinic-title">О клинике</h2>
+					<p class="about-clinic-subtitle">
+						Наши квалифицированные врачи и наркологи предлагают
+						широкий спектр наркологических услуг, включая
+						стационарное лечение, кодирование, и многие другие виды
+						лечения. Мы заботимся о каждом пациенте и гарантируем
+						высокое качество нашей работы. Не стесняйтесь обращаться
+						к нам в любое время, мы всегда готовы оказать
+						наркологическую помощь.
+					</p>
+					<ul class="advantages">
+						<li>
+							<div class="about-clinic-check-img">
+								<img
+									src="/src/images/aboutClinic/checkIcons/01.svg"
+								/>
+							</div>
+							Квалифицированные врачи-наркологи
+						</li>
+						<li>
+							<div class="about-clinic-check-img">
+								<img
+									src="/src/images/aboutClinic/checkIcons/02.svg"
+								/>
+							</div>
+							Находим решение даже в сложных ситуациях
+						</li>
+						<li>
+							<div class="about-clinic-check-img">
+								<img
+									src="/src/images/aboutClinic/checkIcons/03.svg"
+								/>
+							</div>
+							Используем импортные проверенные препараты
+						</li>
+						<li>
+							<div class="about-clinic-check-img">
+								<img
+									src="/src/images/aboutClinic/checkIcons/04.svg"
+								/>
+							</div>
+							Лицензия Л041-01177-91/00561129
+						</li>
+					</ul>
+				</div>
+				<div class="about-clinic-image">
+					<div class="swiper about-clinic-slider">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<img
+									src="src/images/aboutClinic/88347457f87297f9058b87c048249f954fce96a3.png"
+									alt="Клиника"
+								/>
+							</div>
+							<div class="swiper-slide">
+								<img
+									src="src/images/aboutClinic/88347457f87297f9058b87c048249f954fce96a3.png"
+									alt="Оборудование"
+								/>
+							</div>
+							<div class="swiper-slide">
+								<img
+									src="src/images/aboutClinic/88347457f87297f9058b87c048249f954fce96a3.png"
+									alt="Персонал"
+								/>
+							</div>
+							<div class="swiper-slide">
+								<img
+									src="src/images/aboutClinic/88347457f87297f9058b87c048249f954fce96a3.png"
+									alt="Кабинеты"
+								/>
+							</div>
+						</div>
+
+						<!-- Кнопки навигации -->
+						<div class="slider-controls">
+							<button class="slider-btn custom-prev-btn">
+								<svg
+									width="15"
+									height="15"
+									viewBox="0 0 13 15"
+									fill="none"
+									xmlns="http://www.w3.org/2000/svg"
+								>
+									<path
+										d="M8.12134 1.06055L2.12134 7.06055L8.12134 13.0605"
+										stroke="white"
+										stroke-width="3"
+									/>
+								</svg>
+							</button>
+							<button class="slider-btn custom-next-btn">
+								<svg
+									width="15"
+									height="15"
+									viewBox="0 0 8 15"
+									fill="none"
+									xmlns="http://www.w3.org/2000/svg"
+								>
+									<path
+										d="M1.06055 1.06055L7.06055 7.06055L1.06055 13.0605"
+										stroke="white"
+										stroke-width="3"
+									/>
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="container about-clinic-docs-container">
+				<p>
+					Имеем все необходимые документы для предоставления
+					медицинских услуг:
+				</p>
+				<div class="swiper docs-slider">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<a
+								href="src/images/aboutClinic/docs/c4a5fcc68c9a776c53e4af2a73a3f835fce99827 (1).png"
+								data-lightbox="docs"
+								data-title="Документ"
+							>
+								<img
+									src="src/images/aboutClinic/docs/c4a5fcc68c9a776c53e4af2a73a3f835fce99827 (1).png"
+									alt="Документ"
+								/>
+							</a>
+						</div>
+						<div class="swiper-slide">
+							<a
+								href="src/images/aboutClinic/docs/f3cd307a01672061b48cf89dc9a6087f0ff5824a.png"
+								data-lightbox="docs"
+								data-title="Документ"
+							>
+								<img
+									src="src/images/aboutClinic/docs/f3cd307a01672061b48cf89dc9a6087f0ff5824a.png"
+									alt="Документ"
+								/>
+							</a>
+						</div>
+						<div class="swiper-slide">
+							<a
+								href="src/images/aboutClinic/docs/c4a5fcc68c9a776c53e4af2a73a3f835fce99827 (1).png"
+								data-lightbox="docs"
+								data-title="Документ"
+							>
+								<img
+									src="src/images/aboutClinic/docs/c4a5fcc68c9a776c53e4af2a73a3f835fce99827 (1).png"
+									alt="Документ"
+								/>
+							</a>
+						</div>
+						<div class="swiper-slide">
+							<a
+								href="src/images/aboutClinic/docs/f3cd307a01672061b48cf89dc9a6087f0ff5824a.png"
+								data-lightbox="docs"
+								data-title="Документ"
+							>
+								<img
+									src="src/images/aboutClinic/docs/f3cd307a01672061b48cf89dc9a6087f0ff5824a.png"
+									alt="Документ"
+								/>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+        <!-- Блок с мед персоналом -->
+		<section class="medical-staff">
+			<div class="staff-container">
+				<div class="staff-info">
+					<h2>Медицинский персонал</h2>
+					<div class="staff-content active" data-doctor="1">
+						<h3 class="doctor-name">Меринов Артём Вячеславович</h3>
+						<p class="doctor-specialization">
+							Специализация:
+							<span class="doctor-specialization-name"
+								>Врач-нарколог</span
+							>
+						</p>
+						<p class="doctor-experience">
+							Опыт работы:
+							<span class="doctor-experience-age">12 лет</span>
+						</p>
+					</div>
+					<div class="staff-content" data-doctor="2">
+						<h3 class="doctor-name">Иванов Алексей Сергеевич</h3>
+						<p class="doctor-specialization">
+							Специализация:
+							<span class="doctor-specialization-name"
+								>Главный врач-нарколог</span
+							>
+						</p>
+						<p class="doctor-experience">
+							Опыт работы:
+							<span class="doctor-experience-age">15 лет</span>
+						</p>
+					</div>
+					<div class="staff-content" data-doctor="3">
+						<h3 class="doctor-name">Иванов Алексей Сергеевич</h3>
+						<p class="doctor-specialization">
+							Специализация:
+							<span class="doctor-specialization-name"
+								>Главный врач-нарколог</span
+							>
+						</p>
+						<p class="doctor-experience">
+							Опыт работы:
+							<span class="doctor-experience-age">15 лет</span>
+						</p>
+					</div>
+					<div class="staff-content" data-doctor="4">
+						<h3 class="doctor-name">Иванов Алексей Сергеевич</h3>
+						<p class="doctor-specialization">
+							Специализация:
+							<span class="doctor-specialization-name"
+								>Главный врач-нарколог</span
+							>
+						</p>
+						<p class="doctor-experience">
+							Опыт работы:
+							<span class="doctor-experience-age">15 лет</span>
+						</p>
+					</div>
+					<div class="custom-navigation">
+						<button class="custom-prev-btn">
+							<svg
+								width="15"
+								height="15"
+								viewBox="0 0 13 15"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									d="M8.12134 1.06055L2.12134 7.06055L8.12134 13.0605"
+									stroke="white"
+									stroke-width="3"
+								/>
+							</svg>
+						</button>
+						<button class="custom-next-btn">
+							<svg
+								width="15"
+								height="15"
+								viewBox="0 0 8 15"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									d="M1.06055 1.06055L7.06055 7.06055L1.06055 13.0605"
+									stroke="white"
+									stroke-width="3"
+								/>
+							</svg>
+						</button>
+					</div>
+				</div>
+				<div class="staff-slider">
+					<div class="staff-swiper">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide" data-doctor="1">
+								<img
+									src="src/images/staff/943fae977445b5cba53830a2ab095dd2e29aad5e.png"
+									alt="Меринов Артём Вячеславович"
+								/>
+								<div class="mobile-caption">
+									<h3 class="doctor-name">
+										Меринов Артём Вячеславович
+									</h3>
+									<p class="doctor-specialization">
+										Специализация:
+										<span class="doctor-specialization-name"
+											>Врач-нарколог</span
+										>
+									</p>
+									<p class="doctor-experience">
+										Опыт работы:
+										<span class="doctor-experience-age"
+											>12 лет</span
+										>
+									</p>
+								</div>
+							</div>
+							<div class="swiper-slide" data-doctor="2">
+								<img
+									src="src/images/staff/5fee3655b556b7ddae5ffd122f906a6d8f2ef48f.png"
+									alt="Иванов Алексей Сергеевич"
+								/>
+								<div class="mobile-caption">
+									<h3 class="doctor-name">
+										Иванов Алексей Сергеевич
+									</h3>
+									<p class="doctor-specialization">
+										Специализация:
+										<span class="doctor-specialization-name"
+											>Главный врач-нарколог</span
+										>
+									</p>
+									<p class="doctor-experience">
+										Опыт работы:
+										<span class="doctor-experience-age"
+											>15 лет</span
+										>
+									</p>
+								</div>
+							</div>
+							<div class="swiper-slide" data-doctor="3">
+								<img
+									src="src/images/staff/8253b47a3fd1e69e21bfb48f09740b0e3dd78c75.png"
+									alt="Сидоров Дмитрий Иванович"
+								/>
+								<div class="mobile-caption">
+									<h3 class="doctor-name">
+										Иванов Алексей Сергеевич
+									</h3>
+									<p class="doctor-specialization">
+										Специализация:
+										<span class="doctor-specialization-name"
+											>Главный врач-нарколог</span
+										>
+									</p>
+									<p class="doctor-experience">
+										Опыт работы:
+										<span class="doctor-experience-age"
+											>15 лет</span
+										>
+									</p>
+								</div>
+							</div>
+							<div class="swiper-slide" data-doctor="4">
+								<img
+									src="src/images/staff/a5f5f92704cd3cb3fe8eaa349f4232a1cddcd6c2.png"
+									alt="Кузнецова Ольга Петровна"
+								/>
+								<div class="mobile-caption">
+									<h3 class="doctor-name">
+										Иванов Алексей Сергеевич
+									</h3>
+									<p class="doctor-specialization">
+										Специализация:
+										<span class="doctor-specialization-name"
+											>Главный врач-нарколог</span
+										>
+									</p>
+									<p class="doctor-experience">
+										Опыт работы:
+										<span class="doctor-experience-age"
+											>15 лет</span
+										>
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+        <!--  Блок с формой и преимуществами -->
+		<section class="call-section">
+			<div class="container">
+				<div class="call-layout">
+					<div class="call-photo">
+						<img
+							src="src/images/bdb43b1408b9cfca2538be5f5a1fd989e90058bb.jpg"
+							alt="Преимущества вызова нарколога"
+						/>
+					</div>
+					<div class="call-content">
+						<h2 class="call-title">
+							Преимущества <br />
+							вызова нарколога
+						</h2>
+						<p class="call-subtitle">
+							Обслуживание наркологом на дому имеет ряд плюсов,
+							особенно для тех, кто боится огласки. В этой
+							ситуации обращение в частную наркологию максимально
+							отвечает интересам пациента или его родственников.
+						</p>
+						<div class="call-features">
+							<h3>Преимущества нашей клиники:</h3>
+							<div class="call-feature">
+								<div class="call-text">
+									<p>
+										Нарколог на дом прибывает
+										конфиденциально, автомобиль не имеет
+										опознавательных знаков
+										специализированного центра.
+									</p>
+								</div>
+							</div>
+
+							<div class="call-feature">
+								<div class="call-text">
+									<p>
+										Обрыв запойного состояния или снятие
+										абстинентного синдрома проводятся под
+										контролем профессионала, что исключает
+										риски появления осложнений.
+									</p>
+								</div>
+							</div>
+
+							<div class="call-feature">
+								<div class="call-text">
+									<p>
+										Зависимый и его родственники бесплатно
+										получают развернутую консультацию по
+										окончании процедур. Если необходимо,
+										доктор оставляет медикаменты на
+										несколько дней приёма.
+									</p>
+								</div>
+							</div>
+
+							<div class="call-feature">
+								<div class="call-text">
+									<p>
+										Мы не передаем личных данных наших
+										клиентов для постановки на учёт в
+										наркологический диспансер. Обращение к
+										нам для пациентов полностью анонимно.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="call-form">
+					<div class="form-container">
+						<div class="call-form-grid">
+							<div class="call-form-info">
+								<h3>Больной не хочет лечиться?</h3>
+								<p>
+									Врачами создана эффективная технология
+									мотивации пациентов согласиться на терапию.
+								</p>
+								<p>
+									Метод показывает высокие результаты — 8 из
+									10 людей добровольно решаются начать лечение
+									от зависимости.
+								</p>
+							</div>
+							<div class="call-form-divider">
+								<svg
+									width="4"
+									height="295"
+									viewBox="0 0 4 295"
+									fill="none"
+									xmlns="http://www.w3.org/2000/svg"
+								>
+									<path
+										d="M2 0L1.99999 295"
+										stroke="white"
+										stroke-opacity="0.25"
+										stroke-width="4"
+										stroke-dasharray="20 20"
+									/>
+								</svg>
+							</div>
+							<form class="call-request">
+								<div class="call-form-row">
+									<input
+										type="text"
+										class="call-form-input"
+										placeholder="Ваше имя"
+										required
+									/>
+									<input
+										type="tel"
+										class="call-form-input"
+										placeholder="Ваш телефон"
+										required
+									/>
+								</div>
+								<button type="submit" class="call-form-btn">
+									Получить консультацию
+								</button>
+								<div class="call-form-note">
+									<p>
+										Нажимая кнопку «Получить консультацию»,
+										вы соглашаетесь с
+										<a href="#" class="call-form-link"
+											>политикой конфиденциальности</a
+										>
+									</p>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Блок ЧАво -->
+		<section class="faq" id="faq">
+			<div class="container">
+				<h2>Частые вопросы и ответы</h2>
+				<div class="faq-content">
+					<div class="accordion">
+						<div class="accordion-item">
+							<div class="accordion-header">
+								Когда нужно обращаться в наркологическую
+								клинику?
+							</div>
+							<div class="accordion-content">
+								<p>
+									Наши квалифицированные врачи и наркологи
+									предлагают широкий спектр наркологических
+									услуг, включая стационарное лечение,
+									кодирование, и многие другие виды лечения.
+									Мы заботимся о каждом пациенте и гарантируем
+									высокое качество нашей работы. Не
+									стесняйтесь обращаться к нам в любое время,
+									мы всегда готовы оказать наркологическую.
+								</p>
+							</div>
+						</div>
+						<div class="accordion-item">
+							<div class="accordion-header">
+								Сколько ждать приезда врача?
+							</div>
+							<div class="accordion-content">
+								<p>
+									Lorem ipsum dolor sit, amet consectetur
+									adipisicing elit. Inventore ipsa similique
+									est autem, rerum perferendis? At eos,
+									consectetur deleniti laborum suscipit
+									doloribus itaque debitis accusantium
+									inventore obcaecati! Voluptatum, facere ab!
+								</p>
+							</div>
+						</div>
+						<div class="accordion-item">
+							<div class="accordion-header">
+								Какие методики используются для лечения?
+							</div>
+							<div class="accordion-content">
+								<p>
+									Lorem ipsum dolor sit, amet consectetur
+									adipisicing elit. Ab nihil alias sapiente ad
+									reprehenderit, reiciendis quam nisi eos
+									mollitia atque nesciunt id! Harum labore
+									tempore ducimus non repellat, suscipit ad.
+								</p>
+							</div>
+						</div>
+						<div class="accordion-item">
+							<div class="accordion-header">
+								Как сохранить анонимность при обращении?
+							</div>
+							<div class="accordion-content">
+								<p>
+									Lorem, ipsum dolor sit amet consectetur
+									adipisicing elit. Veritatis aut eum officiis
+									quisquam cupiditate recusandae magni minima,
+									consequuntur necessitatibus placeat
+									consectetur aperiam eius harum doloribus,
+									totam neque, sunt quod obcaecati!
+								</p>
+							</div>
+						</div>
+						<div class="accordion-item">
+							<div class="accordion-header">
+								Как сохранить анонимность при обращении?
+							</div>
+							<div class="accordion-content">
+								<p>
+									Lorem ipsum dolor sit amet consectetur
+									adipisicing elit. Odio accusantium est unde
+									quos, culpa eveniet consequuntur
+									perspiciatis. Soluta quidem ullam natus
+									magni, totam quas! Atque aliquam aperiam
+									aliquid beatae vitae.
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="faq-form-container">
+						<form class="faq-form">
+							<h3>Задайте вопрос специалисту</h3>
+							<div class="faq-form-group">
+								<input
+									type="tel"
+									class="faq-form-input"
+									placeholder="Телефон"
+									required
+								/>
+							</div>
+
+							<div class="faq-form-group">
+								<textarea
+									class="faq-form-textarea"
+									placeholder="Ваш вопрос"
+									rows="5"
+								></textarea>
+							</div>
+
+							<button type="submit" class="faq-form-button">
+								Отправить
+							</button>
+
+							<div class="faq-form-agreement">
+								Нажимая кнопку «Отправить», вы соглашаетесь с
+								<a href="#">политикой конфиденциальности</a>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</section>
+
+        <!-- Блок отзывов -->
+		<section class="reviews">
+			<div class="container">
+				<div class="header-reviews">
+					<h2>Отзывы пациентов</h2>
+					<div class="slider-controls">
+						<button class="slider-btn custom-prev-btn">
+							<svg
+								width="15"
+								height="15"
+								viewBox="0 0 13 15"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									d="M8.12134 1.06055L2.12134 7.06055L8.12134 13.0605"
+									stroke="white"
+									stroke-width="3"
+								/>
+							</svg>
+						</button>
+						<button class="slider-btn custom-next-btn">
+							<svg
+								width="15"
+								height="15"
+								viewBox="0 0 8 15"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									d="M1.06055 1.06055L7.06055 7.06055L1.06055 13.0605"
+									stroke="white"
+									stroke-width="3"
+								/>
+							</svg>
+						</button>
+					</div>
+				</div>
+				<div class="swiper reviews-swiper">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<svg
+								width="26"
+								height="20"
+								viewBox="0 0 26 20"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									d="M0 20V14.2777C0 12.6321 0.306867 10.921 0.920601 9.14446C1.55293 7.34923 2.40844 5.65685 3.48712 4.06732C4.58441 2.4591 5.81187 1.10332 7.16953 0L11.8562 3.0575C10.7589 4.72183 9.83834 6.46096 9.09442 8.2749C8.3691 10.0701 8.01574 12.0524 8.03433 14.2216V20H0ZM14.1438 20V14.2777C14.1438 12.6321 14.4506 10.921 15.0644 9.14446C15.6967 7.34923 16.5522 5.65685 17.6309 4.06732C18.7282 2.4591 19.9557 1.10332 21.3133 0L26 3.0575C24.9027 4.72183 23.9821 6.46096 23.2382 8.2749C22.5129 10.0701 22.1595 12.0524 22.1781 14.2216V20H14.1438Z"
+									fill="#0DA3FF"
+								/>
+							</svg>
+							<div class="review-card">
+								<div class="review-header">
+									<h3 class="review-name">ИННА</h3>
+								</div>
+								<div class="review-content">
+									<p class="review-text">
+										Моему сыну 28 лет, но он начал
+										злоупотреблять алкоголем, связался с
+										компанией таких же неприятных ребят,
+										бросил работу. Пришлось выводить его из
+										запоя и отправлять на лечение,
+										реабилитацию. Сотрудники центра сделали
+										для нашей семьи очень многое, они
+										вылечили моего ребенка от зависимости и
+										помогли мне пережить этот сложный
+										период.
+									</p>
+								</div>
+								<button class="read-more-btn">
+									Читать полностью
+								</button>
+								<div class="review-date">28.04.2023</div>
+							</div>
+						</div>
+
+						<div class="swiper-slide">
+							<svg
+								width="26"
+								height="20"
+								viewBox="0 0 26 20"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									d="M0 20V14.2777C0 12.6321 0.306867 10.921 0.920601 9.14446C1.55293 7.34923 2.40844 5.65685 3.48712 4.06732C4.58441 2.4591 5.81187 1.10332 7.16953 0L11.8562 3.0575C10.7589 4.72183 9.83834 6.46096 9.09442 8.2749C8.3691 10.0701 8.01574 12.0524 8.03433 14.2216V20H0ZM14.1438 20V14.2777C14.1438 12.6321 14.4506 10.921 15.0644 9.14446C15.6967 7.34923 16.5522 5.65685 17.6309 4.06732C18.7282 2.4591 19.9557 1.10332 21.3133 0L26 3.0575C24.9027 4.72183 23.9821 6.46096 23.2382 8.2749C22.5129 10.0701 22.1595 12.0524 22.1781 14.2216V20H14.1438Z"
+									fill="#0DA3FF"
+								/>
+							</svg>
+							<div class="review-card">
+								<div class="review-header">
+									<h3 class="review-name">Алина</h3>
+								</div>
+								<div class="review-content">
+									<p class="review-text">
+										Добрый день! В клинику обращались по
+										поводу вывода из запоя, хочу выразить
+										свою благодарность Михаилу и Артуру за
+										профессиональный подход и поддержку,
+										спасибо вам за помощь.
+									</p>
+								</div>
+								<button class="read-more-btn">
+									Читать полностью
+								</button>
+								<div class="review-date">28.04.2023</div>
+							</div>
+						</div>
+
+						<div class="swiper-slide">
+							<svg
+								width="26"
+								height="20"
+								viewBox="0 0 26 20"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									d="M0 20V14.2777C0 12.6321 0.306867 10.921 0.920601 9.14446C1.55293 7.34923 2.40844 5.65685 3.48712 4.06732C4.58441 2.4591 5.81187 1.10332 7.16953 0L11.8562 3.0575C10.7589 4.72183 9.83834 6.46096 9.09442 8.2749C8.3691 10.0701 8.01574 12.0524 8.03433 14.2216V20H0ZM14.1438 20V14.2777C14.1438 12.6321 14.4506 10.921 15.0644 9.14446C15.6967 7.34923 16.5522 5.65685 17.6309 4.06732C18.7282 2.4591 19.9557 1.10332 21.3133 0L26 3.0575C24.9027 4.72183 23.9821 6.46096 23.2382 8.2749C22.5129 10.0701 22.1595 12.0524 22.1781 14.2216V20H14.1438Z"
+									fill="#0DA3FF"
+								/>
+							</svg>
+							<div class="review-card">
+								<div class="review-header">
+									<h3 class="review-name">ИННА</h3>
+								</div>
+								<div class="review-content">
+									<p class="review-text">
+										Моему сыну 28 лет, но он начал
+										злоупотреблять алкоголем, связался с
+										компанией таких же неприятных ребят,
+										бросил работу. Пришлось выводить его из
+										запоя и отправлять на лечение,
+										реабилитацию. Сотрудники центра сделали
+										для нашей семьи очень многое, они
+										вылечили моего ребенка от зависимости и
+										помогли мне пережить этот сложный
+										период.
+									</p>
+								</div>
+								<button class="read-more-btn">
+									Читать полностью
+								</button>
+								<div class="review-date">28.04.2023</div>
+							</div>
+						</div>
+
+						<div class="swiper-slide">
+							<svg
+								width="26"
+								height="20"
+								viewBox="0 0 26 20"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+							>
+								<path
+									d="M0 20V14.2777C0 12.6321 0.306867 10.921 0.920601 9.14446C1.55293 7.34923 2.40844 5.65685 3.48712 4.06732C4.58441 2.4591 5.81187 1.10332 7.16953 0L11.8562 3.0575C10.7589 4.72183 9.83834 6.46096 9.09442 8.2749C8.3691 10.0701 8.01574 12.0524 8.03433 14.2216V20H0ZM14.1438 20V14.2777C14.1438 12.6321 14.4506 10.921 15.0644 9.14446C15.6967 7.34923 16.5522 5.65685 17.6309 4.06732C18.7282 2.4591 19.9557 1.10332 21.3133 0L26 3.0575C24.9027 4.72183 23.9821 6.46096 23.2382 8.2749C22.5129 10.0701 22.1595 12.0524 22.1781 14.2216V20H14.1438Z"
+									fill="#0DA3FF"
+								/>
+							</svg>
+							<div class="review-card">
+								<div class="review-header">
+									<h3 class="review-name">Алина</h3>
+								</div>
+								<div class="review-content">
+									<p class="review-text">
+										Добрый день! В клинику обращались по
+										поводу вывода из запоя, хочу выразить
+										свою благодарность Михаилу и Артуру за
+										профессиональный подход и поддержку,
+										спасибо вам за помощь.
+									</p>
+								</div>
+								<button class="read-more-btn">
+									Читать полностью
+								</button>
+								<div class="review-date">28.04.2023</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="slider-controls-mobile">
+					<button class="slider-btn custom-prev-btn">
+						<svg
+							width="15"
+							height="15"
+							viewBox="0 0 13 15"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								d="M8.12134 1.06055L2.12134 7.06055L8.12134 13.0605"
+								stroke="white"
+								stroke-width="3"
+							/>
+						</svg>
+					</button>
+					<button class="slider-btn custom-next-btn">
+						<svg
+							width="15"
+							height="15"
+							viewBox="0 0 8 15"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								d="M1.06055 1.06055L7.06055 7.06055L1.06055 13.0605"
+								stroke="white"
+								stroke-width="3"
+							/>
+						</svg>
+					</button>
+				</div>
+			</div>
+		</section>
+
+        <!-- Модальное окно для просмотра отзыва -->
+		<div id="reviewModal" class="modal review-modal">
+			<div class="modal-content">
+				<span class="close-btn"
+					><svg
+						width="20"
+						height="20"
+						viewBox="0 0 20 20"
+						fill="none"
+						xmlns="http://www.w3.org/2000/svg"
+					>
+						<path
+							d="M18.7071 0.707108L0.707092 18.7071"
+							stroke="#809BAE"
+							stroke-width="2"
+						/>
+						<path
+							d="M18.7071 18.7071L0.707092 0.707108"
+							stroke="#809BAE"
+							stroke-width="2"
+						/>
+					</svg>
+				</span>
+				<div class="modal-header">
+					<h3 class="modal-name"></h3>
+				</div>
+				<div class="modal-body">
+					<p class="modal-text"></p>
+				</div>
+				<div class="modal-date review-date"></div>
+			</div>
+		</div>
+
+		<!-- Модальное окно cо звонком-->
+		<div class="modal" id="consultation-modal">
+			<div class="modal-content">
+				<span class="close-btn close-btn-consult"
+					><svg
+						width="20"
+						height="20"
+						viewBox="0 0 20 20"
+						fill="none"
+						xmlns="http://www.w3.org/2000/svg"
+					>
+						<path
+							d="M18.7071 0.707108L0.707092 18.7071"
+							stroke="#809BAE"
+							stroke-width="2"
+						/>
+						<path
+							d="M18.7071 18.7071L0.707092 0.707108"
+							stroke="#809BAE"
+							stroke-width="2"
+						/>
+					</svg>
+				</span>
+				<h3>Заказать звонок</h3>
+				<div class="modal-form-section">
+					<p class="modal-form-subtitle">
+						Просто оставьте заявку и мы вам перезвоним в ближайшее
+						время
+					</p>
+					<div class="modal-form-content-wrapper">
+						<form class="modal-form">
+							<div class="modal-form-grid">
+								<div class="modal-form-group">
+									<input
+										type="text"
+										class="modal-form-input"
+										placeholder="Ваше имя"
+										required
+									/>
+								</div>
+								<div class="modal-form-group">
+									<input
+										type="tel"
+										class="modal-form-input"
+										placeholder="Ваш телефон"
+										required
+									/>
+								</div>
+								<button type="submit" class="modal-submit-btn">
+									Отправить
+								</button>
+								<div class="modal-form-agreement">
+									<p>
+										Нажимая кнопку «Отправить», вы
+										соглашаетесь с
+										<a href="#" class="privacy-link"
+											>политикой конфиденциальности</a
+										>
+									</p>
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<footer class="footer">
+			<div class="footer-content">
+				<div class="footer-form-section">
+					<h3 class="footer-form-title">Остались вопросы?</h3>
+					<p class="footer-form-subtitle">
+						Просто оставьте заявку и мы вам перезвоним в ближайшее
+						время
+					</p>
+					<div class="footer-form-content-wrapper">
+						<form class="footer-form">
+							<div class="footer-form-grid">
+								<div class="footer-form-group">
+									<input
+										type="text"
+										class="footer-form-input"
+										placeholder="Ваше имя"
+										required
+									/>
+								</div>
+								<div class="footer-form-group">
+									<input
+										type="tel"
+										class="footer-form-input"
+										placeholder="Ваш телефон"
+										required
+									/>
+								</div>
+								<button type="submit" class="submit-btn">
+									Получить консультацию
+								</button>
+								<div class="footer-form-agreement">
+									<p>
+										Нажимая кнопку «Получить консультацию»,
+										вы соглашаетесь с
+										<a href="#" class="privacy-link"
+											>политикой конфиденциальности</a
+										>
+									</p>
+								</div>
+							</div>
+						</form>
+
+						<div class="footer-person-image">
+							<img
+								src="src/images/d0ffcc3ed8fdc740ede388930285ac99feb1b999.png"
+								alt="Консультант"
+							/>
+						</div>
+					</div>
+				</div>
+
+				<div class="footer-info-section">
+					<div class="legal-info">
+						<p>
+							Услуги предоставляются ООО «ДЕТОКС» по лицензии
+							Л041-01177-91/00561129 от 02.02.2022 г. ОГРН -
+							1182375001511; ИНН: 2312268085
+						</p>
+						<p>
+							295017, Республика Крым, г. Симферополь, ул.
+							Киевская/пр-кт Победы, д. 75/1 (литера А)
+						</p>
+						<p>
+							350000, Краснодарский край, г. Краснодар, тер
+							Западный внутригородской округ, ул. Северная, д.
+							324, кв. 8, 9, 9/1, 10, 11, 3-й этаж
+						</p>
+						<p>
+							Информация, предоставляемая на данном сайте, не
+							замещает посещения вашего лечащего доктора. Она
+							носит исключительно информационный характер и не
+							является публичной офертой.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="footer-alert">
+				<span class="footer-alert-text"
+					>Имеются противопоказания. Проконсультируйтесь с
+					врачом.</span
+				>
+			</div>
+		</footer>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+		<script src="./src/js/script.js"></script>
+	</body>
+</html>
